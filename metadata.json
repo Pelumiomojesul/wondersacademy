@@ -1,0 +1,6 @@
+{
+  "name": "Wonders Academy School",
+  "description": "Wonders Academy School — Holistic, child-centred international education at Osapa London, Lekki, Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
